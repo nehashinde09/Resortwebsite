@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registration Form</title>
+
+    <style>
+        body{
+            background-image: url("resort.jpg");
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+        }
+
+        h2{
+            color: darkblue;
+        }
+
+        a{
+            color: blue;
+            text-decoration: none;
+        }
+
+        table{
+            background-color: white;
+        }
+
+        td{
+            padding: 8px;
+        }
+
+        input, select{
+            padding: 5px;
+        }
+
+        input[type="submit"]{
+            background-color: purple;
+            color: white;
+            border: none;
+            padding: 8px 15px;
+        }
+
+        input[type="reset"]{
+            background-color: orange;
+            color: white;
+            border: none;
+            padding: 8px 15px;
+        }
+    </style>
+
+</head>
+
+<body>
+
+<hr>
+
+<div align="center">
+
+<h2>Booking Form</h2>
+
+<div align="center">
+    <a href="home1.html">Home</a> |
+    <a href="about.html">About</a> |
+    <a href="display.html">Display</a> |
+    <a href="booking.html">Booking</a>
+</div>
+
+<hr>
+
+<form>
+
+<table border="1" cellpadding="8">
+
+<tr>
+    <td>Name</td>
+    <td>
+        <input type="text" placeholder="Enter Your Name" required>
+    </td>
+</tr>
+
+<tr>
+    <td>Mobile Number</td>
+    <td>
+        <input type="tel" placeholder="Enter Mobile Number" required>
+    </td>
+</tr>
+
+<tr>
+    <td>Room Type</td>
+    <td>
+        <input type="checkbox"> First Class
+        <input type="checkbox"> Second Class
+        <input type="checkbox"> Normal
+    </td>
+</tr>
+
+<tr>
+    <td>Number of Persons</td>
+    <td>
+        <select required>
+            <option>Select</option>
+            <option>One</option>
+            <option>Two</option>
+            <option>Three</option>
+            <option>Five or More</option>
+        </select>
+    </td>
+</tr>
+
+<tr>
+    <td>Check In</td>
+    <td>
+        <input type="date" required>
+    </td>
+</tr>
+
+<tr>
+    <td>Check Out</td>
+    <td>
+        <input type="date" required>
+    </td>
+</tr>
+
+<tr>
+    <td colspan="2" align="center">
+        <input type="submit" value="Book Now">
+        <input type="reset" value="Reset">
+    </td>
+</tr>
+
+</table>
+
+</form>
+
+</div>
+
+</body>
+</html>
